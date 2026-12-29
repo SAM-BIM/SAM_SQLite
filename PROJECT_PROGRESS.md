@@ -1,5 +1,14 @@
 # Project Progress - SAM_SQLite (2026-Q4)
 
+## Q4 release merged into master (SAM_SQLite#8) - 2026-12-29
+
+- **PR/status:** [SAM_SQLite#8](https://github.com/SAM-BIM/SAM_SQLite/pull/8) merged into `master` at `33d869f9114d9846e8fea2dc1a4de8fb35ca9519` on 2026-12-29.
+- **Work:** promoted `release/2026-Q4` (`1b38151f13dae0422610f8cb54e60bbbd3f92755`) into `master` with a merge commit. The merge tree equals the release tree.
+- **Decisions:** the release branch is `sow/2026-Q4` without the internal agent and continuity files; other internal-looking documentation is retained, and non-essential documentation housekeeping is deferred to Q1 (owner, 2026-12-29).
+- **Validation:** push-to-`master` runs on the merge commit: [Build (Windows) success](https://github.com/SAM-BIM/SAM_SQLite/actions/runs/52542526816).
+- **Remaining gaps:** Not done, as instructed: installer, tags, publication, deployment, quarter freeze, Q1 bootstrap. `sow/2026-Q4` and `release/2026-Q4` are kept.
+- **Follow-up:** none for this merge. Installer, tags and publication remain a separate owner decision.
+
 ## Q4 agent instructions rollout closeout - 2026-10-12
 
 - SAM-BIM/SAM_SQLite#6 merged as `7e45a53dc3a7e3365f01430084c4cd48f45b7326` (merge commit pinned to approved head `fe40b3016a8e96c4e5189da2997fcc43f6bc6dcf`; base `sow/2026-Q4` `b2642239f7267159bdcd5a48ce5e23c17a95e1e7`; validated content `106e9592ed7be26dc218a946effca09a0b1ac6de`). Owner-authorized 2026-10-12 after an independent review (`AGENT_ROLLOUT_REVIEW_2026-10-12.md`, local to the owner's workspace, not committed).
